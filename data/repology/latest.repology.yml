@@ -1,81 +1,58 @@
-- repo: debian_unstable
-  subrepo: sid/main
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
   srcname: gcli
   binnames:
     - gcli
   visiblename: gcli
-  version: 2.14.0
-  origversion: 2.14.0-2
-  status: newest
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - misc
-- repo: deepin_25
-  subrepo: community
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.3.0
-  origversion: 2.3.0-1
+  version: 2.13.0
+  origversion: 2.13.0-2
   status: outdated
   maintainers:
     - sjr@debian.org
   categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
+    - universe/misc
+- repo: alpine_edge
+  subrepo: testing
   srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.14.0
-  origversion: 2.14.0-2
-  status: newest
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - misc
-- repo: freebsd
-  srcname: devel/gcli
   binname: gcli
-  visiblename: devel/gcli
-  version: 2.14.0
-  origversion: null
-  status: newest
-  summary: CLI utility to interact with various Git forges
+  visiblename: gcli
+  version: 2.9.1
+  origversion: 2.9.1-r2
+  status: outdated
+  summary: Portable GitHub/GitLab/Gitea CLI tool
   maintainers:
-    - fuz@freebsd.org
-  categories:
-    - devel
-- repo: homebrew
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: testing
   srcname: gcli
-  visiblename: gcli
-  version: 2.14.0
-  origversion: null
-  status: newest
-  summary: Portable Git(hub|lab|tea)/Forgejo/Bugzilla CLI tool
-- repo: homebrew
-  srcname: gcli
-  visiblename: gcli
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Portable Git(hub|lab|tea)/Forgejo/Bugzilla CLI tool
-- repo: kali_rolling
-  subrepo: main
+  binname: gcli-doc
+  visiblename: gcli-doc
+  version: 2.9.1
+  origversion: 2.9.1-r2
+  status: outdated
+  summary: Portable GitHub/GitLab/Gitea CLI tool (documentation)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alt_p11
   srcname: gcli
   binnames:
     - gcli
+    - gcli-debuginfo
   visiblename: gcli
-  version: 2.14.0
-  origversion: 2.14.0-2
-  status: newest
+  version: 2.9.0
+  origversion: 2.9.0-alt1
+  status: outdated
+  summary: Portable CLI tool for interacting with Git(Hub|Lab|Tea) from the command line
   maintainers:
-    - sjr@debian.org
+    - writers@altlinux.org
+  licenses:
+    - BSD-2-Clause
   categories:
-    - misc
+    - Development/Other
 - repo: altsisyphus
   srcname: gcli
   binnames:
@@ -176,48 +153,84 @@
     - sjr@debian.org
   categories:
     - misc
-- repo: alpine_edge
-  subrepo: testing
-  srcname: gcli
-  binname: gcli
-  visiblename: gcli
-  version: 2.9.1
-  origversion: 2.9.1-r2
-  status: outdated
-  summary: Portable GitHub/GitLab/Gitea CLI tool
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: testing
-  srcname: gcli
-  binname: gcli-doc
-  visiblename: gcli-doc
-  version: 2.9.1
-  origversion: 2.9.1-r2
-  status: outdated
-  summary: Portable GitHub/GitLab/Gitea CLI tool (documentation)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: alt_p11
+- repo: debian_unstable
+  subrepo: sid/main
   srcname: gcli
   binnames:
     - gcli
-    - gcli-debuginfo
   visiblename: gcli
-  version: 2.9.0
-  origversion: 2.9.0-alt1
-  status: outdated
-  summary: Portable CLI tool for interacting with Git(Hub|Lab|Tea) from the command line
+  version: 2.14.0
+  origversion: 2.14.0-2
+  status: newest
   maintainers:
-    - writers@altlinux.org
-  licenses:
-    - BSD-2-Clause
+    - sjr@debian.org
   categories:
-    - Development/Other
+    - misc
+- repo: deepin_25
+  subrepo: community
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: outdated
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.14.0
+  origversion: 2.14.0-2
+  status: newest
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - misc
+- repo: freebsd
+  srcname: devel/gcli
+  binname: gcli
+  visiblename: devel/gcli
+  version: 2.14.0
+  origversion: null
+  status: newest
+  summary: CLI utility to interact with various Git forges
+  maintainers:
+    - fuz@freebsd.org
+  categories:
+    - devel
+- repo: homebrew
+  srcname: gcli
+  visiblename: gcli
+  version: 2.14.0
+  origversion: null
+  status: newest
+  summary: Portable Git(hub|lab|tea)/Forgejo/Bugzilla CLI tool
+- repo: homebrew
+  srcname: gcli
+  visiblename: gcli
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Portable Git(hub|lab|tea)/Forgejo/Bugzilla CLI tool
+- repo: kali_rolling
+  subrepo: main
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.14.0
+  origversion: 2.14.0-2
+  status: newest
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - misc
 - repo: macports
   srcname: devel/gcli
   binname: gcli
@@ -282,6 +295,17 @@
   version: 2.11.0
   origversion: null
   status: outdated
+  summary: Portable Git(Hub|Lab|ea) CLI tool
+  maintainers:
+    - johannes.maier@mailbox.org
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_26_11
+  srcname: gcli
+  visiblename: gcli
+  version: 2.14.0
+  origversion: null
+  status: newest
   summary: Portable Git(Hub|Lab|ea) CLI tool
   maintainers:
     - johannes.maier@mailbox.org
@@ -479,19 +503,6 @@
     - sjr@debian.org
   categories:
     - universe/misc
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.13.0
-  origversion: 2.13.0-2
-  status: outdated
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - universe/misc
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
   srcname: gcli
@@ -499,7 +510,7 @@
     - gcli
   visiblename: gcli
   version: 2.14.0
-  origversion: 2.14.0-1
+  origversion: 2.14.0-2
   status: newest
   maintainers:
     - sjr@debian.org
