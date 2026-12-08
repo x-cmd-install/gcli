@@ -37,22 +37,37 @@ Total: **36,183** lines of code across **286** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 196 · **Forks**: 9 · **Open issues**: 79 · **Contributors**: 14
+- **Stars**: 196 · **Forks**: 9 · **Open issues**: 80 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 76 · **Open issues**: 3 · **Commits**: 2536
+- **Releases**: 35 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 76 · **Open issues**: 4 · **Commits**: 2536
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-07 | 1 | 0 | 0 | 0 | 0 | 13 |
-| 90d | 2026-09-07 | 1 | 0 | 0 | 0 | 0 | 26 |
-| last180d | 2026-06-09 | 2 | 0 | 0 | 2 | 0 | 86 |
-| 360d | 2025-12-11 | 5 | 0 | 0 | 2 | 1 | 243 |
-| last720d | 2024-12-16 | 11 | 0 | 0 | 8 | 1 | 542 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 1 | 5 |
+| last60d | 2026-10-09 | 1 | 0 | 0 | 0 | 1 | 13 |
+| 90d | 2026-09-09 | 1 | 0 | 0 | 0 | 1 | 26 |
+| last180d | 2026-06-11 | 2 | 0 | 0 | 2 | 1 | 86 |
+| 360d | 2025-12-13 | 5 | 0 | 0 | 2 | 2 | 243 |
+| last720d | 2024-12-18 | 11 | 0 | 0 | 8 | 2 | 542 |
+
+## Distribution status
+
+Reported by **43** distros on [repology.org](https://repology.org/project/gcli). **12** are ✅ on the latest upstream release, **30** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.14.0` | ✅ latest |
+| Debian 14 | `2.14.0` | ✅ latest |
+| Debian 13 | `2.3.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.9.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.2.0` | ⚠️ outdated |
+| Homebrew | `2.14.0` | ✅ latest |
+| Nix unstable | `2.14.0` | ✅ latest |
+| Alpine edge | `2.9.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +78,4 @@ Install metadata for gcli lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:12:34Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:46:33Z._
