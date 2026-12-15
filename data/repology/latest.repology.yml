@@ -1,24 +1,63 @@
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
+- repo: debian_14
+  subrepo: forky/main
   srcname: gcli
   binnames:
     - gcli
   visiblename: gcli
-  version: 2.13.0
-  origversion: 2.13.0-2
+  version: 2.14.0
+  origversion: 2.14.0-2
+  status: newest
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - misc
+- repo: debian_12_backports
+  subrepo: bookworm-backports/main
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.3.0
+  origversion: 2.3.0-1~bpo12+1
   status: outdated
   maintainers:
     - sjr@debian.org
   categories:
-    - universe/misc
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: outdated
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - misc
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: outdated
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - misc
 - repo: alpine_edge
   subrepo: testing
   srcname: gcli
   binname: gcli
   visiblename: gcli
-  version: 2.9.1
-  origversion: 2.9.1-r2
-  status: outdated
+  version: 2.14.0
+  origversion: 2.14.0-r0
+  status: newest
   summary: Portable GitHub/GitLab/Gitea CLI tool
   maintainers:
     - folliekazetani@protonmail.com
@@ -29,9 +68,9 @@
   srcname: gcli
   binname: gcli-doc
   visiblename: gcli-doc
-  version: 2.9.1
-  origversion: 2.9.1-r2
-  status: outdated
+  version: 2.14.0
+  origversion: 2.14.0-r0
+  status: newest
   summary: Portable GitHub/GitLab/Gitea CLI tool (documentation)
   maintainers:
     - folliekazetani@protonmail.com
@@ -87,7 +126,7 @@
   binname: gcli
   visiblename: gcli
   version: 2.13.0
-  origversion: 2.13.0-r0
+  origversion: 2.13.0-r1
   status: outdated
   summary: CLI tool for interacting with Git(Hub|Lab|Tea)
   licenses:
@@ -98,7 +137,7 @@
   binname: gcli-doc
   visiblename: gcli-doc
   version: 2.13.0
-  origversion: 2.13.0-r0
+  origversion: 2.13.0-r1
   status: outdated
   summary: CLI tool for interacting with Git(Hub|Lab|Tea) (documentation)
   licenses:
@@ -109,50 +148,11 @@
   binname: gcli-man
   visiblename: gcli-man
   version: 2.13.0
-  origversion: 2.13.0-r0
+  origversion: 2.13.0-r1
   status: outdated
   summary: CLI tool for interacting with Git(Hub|Lab|Tea) (manual pages)
   licenses:
     - BSD-2-Clause
-- repo: debian_12_backports
-  subrepo: bookworm-backports/main
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.3.0
-  origversion: 2.3.0-1~bpo12+1
-  status: outdated
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - misc
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.3.0
-  origversion: 2.3.0-1
-  status: outdated
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - misc
-- repo: debian_14
-  subrepo: forky/main
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.14.0
-  origversion: 2.14.0-2
-  status: newest
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - misc
 - repo: debian_unstable
   subrepo: sid/main
   srcname: gcli
@@ -335,19 +335,6 @@
     - sjr@debian.org
   categories:
     - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.3.0
-  origversion: 2.3.0-1
-  status: outdated
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - misc
 - repo: pkgsrc_2026_2
   srcname: devel/gcli
   binname: gcli
@@ -498,6 +485,19 @@
   visiblename: gcli
   version: 2.9.1
   origversion: 2.9.1-1
+  status: outdated
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.13.0
+  origversion: 2.13.0-2
   status: outdated
   maintainers:
     - sjr@debian.org
