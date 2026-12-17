@@ -1,50 +1,37 @@
-- repo: debian_14
-  subrepo: forky/main
+- repo: freebsd
+  srcname: devel/gcli
+  binname: gcli
+  visiblename: devel/gcli
+  version: 2.14.0
+  origversion: null
+  status: outdated
+  summary: CLI utility to interact with various Git forges
+  maintainers:
+    - fuz@freebsd.org
+  categories:
+    - devel
+- repo: homebrew
+  srcname: gcli
+  visiblename: gcli
+  version: 2.14.1
+  origversion: null
+  status: newest
+  summary: Portable Git(hub|lab|tea)/Forgejo/Bugzilla CLI tool
+- repo: homebrew
+  srcname: gcli
+  visiblename: gcli
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Portable Git(hub|lab|tea)/Forgejo/Bugzilla CLI tool
+- repo: kali_rolling
+  subrepo: main
   srcname: gcli
   binnames:
     - gcli
   visiblename: gcli
   version: 2.14.0
   origversion: 2.14.0-2
-  status: newest
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - misc
-- repo: debian_12_backports
-  subrepo: bookworm-backports/main
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.3.0
-  origversion: 2.3.0-1~bpo12+1
-  status: outdated
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.3.0
-  origversion: 2.3.0-1
-  status: outdated
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - misc
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.3.0
-  origversion: 2.3.0-1
   status: outdated
   maintainers:
     - sjr@debian.org
@@ -57,7 +44,7 @@
   visiblename: gcli
   version: 2.14.0
   origversion: 2.14.0-r0
-  status: newest
+  status: outdated
   summary: Portable GitHub/GitLab/Gitea CLI tool
   maintainers:
     - folliekazetani@protonmail.com
@@ -70,7 +57,7 @@
   visiblename: gcli-doc
   version: 2.14.0
   origversion: 2.14.0-r0
-  status: newest
+  status: outdated
   summary: Portable GitHub/GitLab/Gitea CLI tool (documentation)
   maintainers:
     - folliekazetani@protonmail.com
@@ -112,8 +99,8 @@
   srcname: gcli
   binname: gcli
   visiblename: gcli
-  version: 2.14.0
-  origversion: 2.14.0-1
+  version: 2.14.1
+  origversion: 2.14.1-1
   status: newest
   summary: A CLI for Github, Gitlab and Gitea written in C
   maintainers:
@@ -153,6 +140,45 @@
   summary: CLI tool for interacting with Git(Hub|Lab|Tea) (manual pages)
   licenses:
     - BSD-2-Clause
+- repo: debian_12_backports
+  subrepo: bookworm-backports/main
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.3.0
+  origversion: 2.3.0-1~bpo12+1
+  status: outdated
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - misc
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: outdated
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - misc
+- repo: debian_14
+  subrepo: forky/main
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.14.0
+  origversion: 2.14.0-2
+  status: outdated
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - misc
 - repo: debian_unstable
   subrepo: sid/main
   srcname: gcli
@@ -161,7 +187,7 @@
   visiblename: gcli
   version: 2.14.0
   origversion: 2.14.0-2
-  status: newest
+  status: outdated
   maintainers:
     - sjr@debian.org
   categories:
@@ -187,46 +213,7 @@
   visiblename: gcli
   version: 2.14.0
   origversion: 2.14.0-2
-  status: newest
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - misc
-- repo: freebsd
-  srcname: devel/gcli
-  binname: gcli
-  visiblename: devel/gcli
-  version: 2.14.0
-  origversion: null
-  status: newest
-  summary: CLI utility to interact with various Git forges
-  maintainers:
-    - fuz@freebsd.org
-  categories:
-    - devel
-- repo: homebrew
-  srcname: gcli
-  visiblename: gcli
-  version: 2.14.0
-  origversion: null
-  status: newest
-  summary: Portable Git(hub|lab|tea)/Forgejo/Bugzilla CLI tool
-- repo: homebrew
-  srcname: gcli
-  visiblename: gcli
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Portable Git(hub|lab|tea)/Forgejo/Bugzilla CLI tool
-- repo: kali_rolling
-  subrepo: main
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.14.0
-  origversion: 2.14.0-2
-  status: newest
+  status: outdated
   maintainers:
     - sjr@debian.org
   categories:
@@ -300,12 +287,25 @@
     - johannes.maier@mailbox.org
   licenses:
     - BSD-2-Clause
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.14.0
+  origversion: 2.14.0-2
+  status: outdated
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - universe/misc
 - repo: nix_stable_26_11
   srcname: gcli
   visiblename: gcli
   version: 2.14.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Portable Git(Hub|Lab|ea) CLI tool
   maintainers:
     - johannes.maier@mailbox.org
@@ -316,7 +316,7 @@
   visiblename: gcli
   version: 2.14.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Portable Git(Hub|Lab|ea) CLI tool
   maintainers:
     - johannes.maier@mailbox.org
@@ -324,6 +324,19 @@
     - BSD-2-Clause
 - repo: parrot
   subrepo: parrot/main
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: outdated
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: gcli
   binnames:
     - gcli
@@ -405,7 +418,7 @@
   visiblename: gcli
   version: 2.14.0
   origversion: 2.14.0-2
-  status: newest
+  status: outdated
   maintainers:
     - sjr@debian.org
   categories:
@@ -433,7 +446,7 @@
   visiblename: development/gcli
   version: 2.14.0
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - xaizek@posteo.net
   categories:
@@ -499,19 +512,6 @@
   version: 2.13.0
   origversion: 2.13.0-2
   status: outdated
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.14.0
-  origversion: 2.14.0-2
-  status: newest
   maintainers:
     - sjr@debian.org
   categories:
