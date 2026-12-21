@@ -14,12 +14,12 @@ x install gcli
 
 ## Code insight
 
-Total: **36,342** lines of code across **287** files in the top 5 languages.
+Total: **36,370** lines of code across **287** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 25,157 | 4,527 | 5,952 | 126 |
-| Autoconf | 4,209 | 59 | 124 | 21 |
+| Autoconf | 4,237 | 59 | 124 | 21 |
 | CHeader | 3,461 | 3,345 | 1,302 | 111 |
 | Json | 1,453 | 0 | 7 | 25 |
 | Sh | 700 | 117 | 82 | 4 |
@@ -33,7 +33,7 @@ Total: **36,342** lines of code across **287** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.14.1` (2026-12-16)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 
 ## Popularity
 
@@ -41,18 +41,33 @@ Total: **36,342** lines of code across **287** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 76 · **Open issues**: 4 · **Commits**: 2554
+- **Releases**: 36 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 76 · **Open issues**: 4 · **Commits**: 2557
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 0 | 0 | 0 | 1 | 21 |
-| last60d | 2026-10-21 | 2 | 0 | 0 | 0 | 1 | 28 |
-| 90d | 2026-09-21 | 2 | 0 | 0 | 0 | 1 | 38 |
-| last180d | 2026-06-23 | 3 | 0 | 0 | 2 | 1 | 83 |
-| 360d | 2025-12-25 | 6 | 0 | 0 | 2 | 2 | 250 |
-| last720d | 2024-12-30 | 12 | 0 | 0 | 8 | 2 | 547 |
+| 30d | 2026-11-21 | 1 | 0 | 0 | 0 | 1 | 24 |
+| last60d | 2026-10-22 | 2 | 0 | 0 | 0 | 1 | 31 |
+| 90d | 2026-09-22 | 2 | 0 | 0 | 0 | 1 | 41 |
+| last180d | 2026-06-24 | 3 | 0 | 0 | 2 | 1 | 86 |
+| 360d | 2025-12-26 | 6 | 0 | 0 | 2 | 2 | 253 |
+| last720d | 2024-12-31 | 12 | 0 | 0 | 8 | 2 | 550 |
+
+## Distribution status
+
+Reported by **43** distros on [repology.org](https://repology.org/project/gcli). **5** are ✅ on the latest upstream release, **37** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.14.1` | ✅ latest |
+| Debian 14 | `2.14.0` | ⚠️ outdated |
+| Debian 13 | `2.3.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.9.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.2.0` | ⚠️ outdated |
+| Homebrew | `2.14.1` | ✅ latest |
+| Nix unstable | `2.14.0` | ⚠️ outdated |
+| Alpine edge | `2.14.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +78,4 @@ Install metadata for gcli lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:43:44Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:13:54Z._
