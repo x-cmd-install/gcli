@@ -14,13 +14,13 @@ x install gcli
 
 ## Code insight
 
-Total: **36,371** lines of code across **287** files in the top 5 languages.
+Total: **36,382** lines of code across **287** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 25,157 | 4,527 | 5,952 | 126 |
+| C | 25,161 | 4,532 | 5,953 | 126 |
 | Autoconf | 4,237 | 59 | 124 | 21 |
-| CHeader | 3,461 | 3,345 | 1,302 | 111 |
+| CHeader | 3,468 | 3,348 | 1,303 | 111 |
 | Json | 1,453 | 0 | 7 | 25 |
 | Sh | 700 | 117 | 82 | 4 |
 
@@ -33,7 +33,7 @@ Total: **36,371** lines of code across **287** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.14.1` (2026-12-16)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-26
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **36,371** lines of code across **287** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 76 · **Open issues**: 4 · **Commits**: 2561
+- **Releases**: 36 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 77 · **Open issues**: 3 · **Commits**: 2566
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 0 | 0 | 0 | 1 | 28 |
-| last60d | 2026-10-27 | 2 | 0 | 0 | 0 | 1 | 35 |
-| 90d | 2026-09-27 | 2 | 0 | 0 | 0 | 1 | 45 |
-| last180d | 2026-06-29 | 3 | 0 | 0 | 2 | 1 | 90 |
-| 360d | 2025-12-31 | 6 | 0 | 0 | 2 | 2 | 257 |
-| last720d | 2025-01-05 | 11 | 0 | 0 | 8 | 2 | 545 |
+| 30d | 2026-11-27 | 1 | 0 | 0 | 1 | 0 | 29 |
+| last60d | 2026-10-28 | 2 | 0 | 0 | 1 | 0 | 38 |
+| 90d | 2026-09-28 | 2 | 0 | 0 | 1 | 0 | 46 |
+| last180d | 2026-06-30 | 3 | 0 | 0 | 3 | 0 | 92 |
+| 360d | 2026-01-01 | 5 | 0 | 0 | 3 | 1 | 262 |
+| last720d | 2025-01-06 | 11 | 0 | 0 | 9 | 1 | 547 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for gcli lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:38:01Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:28:41Z._
