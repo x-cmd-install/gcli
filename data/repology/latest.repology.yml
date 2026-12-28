@@ -1,27 +1,16 @@
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: gcli
   binnames:
     - gcli
   visiblename: gcli
-  version: 2.13.0
-  origversion: 2.13.0-2
-  status: outdated
+  version: 2.14.1
+  origversion: 2.14.1-1
+  status: newest
   maintainers:
     - sjr@debian.org
   categories:
-    - universe/misc
-- repo: nix_stable_25_11
-  srcname: gcli
-  visiblename: gcli
-  version: 2.9.1
-  origversion: null
-  status: outdated
-  summary: Portable Git(Hub|Lab|ea) CLI tool
-  maintainers:
-    - johannes.maier@mailbox.org
-  licenses:
-    - BSD-2-Clause
+    - misc
 - repo: alpine_edge
   subrepo: testing
   srcname: gcli
@@ -157,9 +146,9 @@
   binnames:
     - gcli
   visiblename: gcli
-  version: 2.14.0
-  origversion: 2.14.0-2
-  status: outdated
+  version: 2.14.1
+  origversion: 2.14.1-1
+  status: newest
   maintainers:
     - sjr@debian.org
   categories:
@@ -186,19 +175,6 @@
   version: 2.3.0
   origversion: 2.3.0-1
   status: outdated
-  maintainers:
-    - sjr@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: gcli
-  binnames:
-    - gcli
-  visiblename: gcli
-  version: 2.14.1
-  origversion: 2.14.1-1
-  status: newest
   maintainers:
     - sjr@debian.org
   categories:
@@ -235,9 +211,9 @@
   binnames:
     - gcli
   visiblename: gcli
-  version: 2.14.0
-  origversion: 2.14.0-2
-  status: outdated
+  version: 2.14.1
+  origversion: 2.14.1-1
+  status: newest
   maintainers:
     - sjr@debian.org
   categories:
@@ -289,6 +265,17 @@
     - johannes.maier@mailbox.org
   licenses:
     - BSD-2-Clause
+- repo: nix_stable_25_11
+  srcname: gcli
+  visiblename: gcli
+  version: 2.9.1
+  origversion: null
+  status: outdated
+  summary: Portable Git(Hub|Lab|ea) CLI tool
+  maintainers:
+    - johannes.maier@mailbox.org
+  licenses:
+    - BSD-2-Clause
 - repo: nix_stable_26_05
   srcname: gcli
   visiblename: gcli
@@ -323,7 +310,7 @@
   licenses:
     - BSD-2-Clause
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: gcli
   binnames:
     - gcli
@@ -336,7 +323,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: gcli
   binnames:
     - gcli
@@ -503,6 +490,19 @@
     - sjr@debian.org
   categories:
     - universe/misc
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: gcli
+  binnames:
+    - gcli
+  visiblename: gcli
+  version: 2.13.0
+  origversion: 2.13.0-2
+  status: outdated
+  maintainers:
+    - sjr@debian.org
+  categories:
+    - universe/misc
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
   srcname: gcli
@@ -516,6 +516,18 @@
     - sjr@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: gcli
+  binname: gcli
+  visiblename: gcli
+  version: 2.14.1
+  origversion: 2.14.1-1
+  status: newest
+  summary: A CLI for Github, Gitlab and Gitea written in C
+  maintainers:
+    - werenter@aur
+  licenses:
+    - BSD-2-Clause
 - repo: yacp
   srcname: gcli
   binnames:
