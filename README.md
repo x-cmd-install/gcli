@@ -14,13 +14,13 @@ x install gcli
 
 ## Code insight
 
-Total: **36,382** lines of code across **287** files in the top 5 languages.
+Total: **36,987** lines of code across **292** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 25,161 | 4,532 | 5,953 | 126 |
-| Autoconf | 4,237 | 59 | 124 | 21 |
-| CHeader | 3,468 | 3,348 | 1,303 | 111 |
+| C | 25,707 | 4,649 | 6,078 | 129 |
+| Autoconf | 4,240 | 59 | 124 | 21 |
+| CHeader | 3,524 | 3,407 | 1,325 | 113 |
 | Json | 1,453 | 0 | 7 | 25 |
 | Sh | 700 | 117 | 82 | 4 |
 
@@ -33,26 +33,26 @@ Total: **36,382** lines of code across **287** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.14.1` (2026-12-16)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-30
 
 ## Popularity
 
-- **Stars**: 198 · **Forks**: 10 · **Open issues**: 80 · **Contributors**: 15
+- **Stars**: 197 · **Forks**: 10 · **Open issues**: 80 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 77 · **Open issues**: 3 · **Commits**: 2566
+- **Releases**: 36 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 77 · **Open issues**: 3 · **Commits**: 2601
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 0 | 0 | 1 | 0 | 29 |
-| last60d | 2026-10-31 | 2 | 0 | 0 | 1 | 0 | 38 |
-| 90d | 2026-10-01 | 2 | 0 | 0 | 1 | 0 | 46 |
-| last180d | 2026-07-03 | 3 | 0 | 0 | 3 | 0 | 92 |
-| 360d | 2026-01-04 | 5 | 0 | 0 | 3 | 1 | 262 |
-| last720d | 2025-01-09 | 11 | 0 | 0 | 9 | 1 | 547 |
+| 30d | 2026-12-01 | 1 | 0 | 0 | 1 | 0 | 43 |
+| last60d | 2026-11-01 | 2 | 0 | 0 | 1 | 0 | 52 |
+| 90d | 2026-10-02 | 2 | 0 | 0 | 1 | 0 | 60 |
+| last180d | 2026-07-04 | 3 | 0 | 0 | 3 | 0 | 127 |
+| 360d | 2026-01-05 | 5 | 0 | 0 | 3 | 1 | 297 |
+| last720d | 2025-01-10 | 11 | 0 | 0 | 9 | 1 | 582 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for gcli lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:58:32Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:59:45Z._
